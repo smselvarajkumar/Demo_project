@@ -1,0 +1,30 @@
+body{
+    position: relative;
+    margin: 500px;
+}
+.first{
+    position: relative;
+    background-color: aqua;
+    width: 450px;
+    margin-top: -450px;
+}
+.first img{
+    width: 90px;
+    height: 90px;
+    margin-left: 180px;
+}
+.second{
+    position: absolute;
+    background-color: rgb(159, 158, 158);
+width: 450px;
+}
+h1{
+    margin-left: 175px;
+}
+p{
+    margin-left: 175px;
+    margin-top: 5000;
+}
+h2{
+    height: -850px;
+}
